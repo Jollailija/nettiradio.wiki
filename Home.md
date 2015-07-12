@@ -1,3 +1,3 @@
 # Welcome to the Nettiradio wiki!
 
-Here you will find all sorts of stuff about the development of Nettiradiot!
+Here you can create and edit pages to use for documentation, examples, support, or anything you wish.
